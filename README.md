@@ -18,14 +18,14 @@ Audio:
 
 Photos:
 
-<img width="640" height="636" alt="love-on-top" src="https://github.com/user-attachments/assets/225f16cc-d5e7-4b81-a762-c1df73f09832" />
-<img width="640" height="640" alt="if-aint-got-you" src="https://github.com/user-attachments/assets/226fcbbe-38fc-404c-af4e-e0db0cfcfdca" />
-<img width="604" height="604" alt="i-choose" src="https://github.com/user-attachments/assets/9faf9d8a-82ae-4b61-83b8-195359e5409e" />
-<img width="447" height="447" alt="here-with-me" src="https://github.com/user-attachments/assets/0f9df90a-2646-425a-981d-fcb249a07613" />
-<img width="300" height="300" alt="best-part" src="https://github.com/user-attachments/assets/8d80c470-d444-44f9-b25d-9e1329747794" />
-<img width="500" height="500" alt="ruin the friendship" src="https://github.com/user-attachments/assets/c2cea56b-a4d7-4ab1-a2b4-819c8d528ad5" />
-<img width="640" height="640" alt="risk-it-all" src="https://github.com/user-attachments/assets/562ddf61-eacc-4b53-91c6-2995e413b75a" />
-<img width="640" height="640" alt="old-love" src="https://github.com/user-attachments/assets/b80ac2fa-7da9-4b85-b72a-f6617cefd835" />
-<img width="640" height="640" alt="na-para-bang" src="https://github.com/user-attachments/assets/3c4bc5e8-563d-41ab-8662-6580ab8703e3" />
-<img width="640" height="640" alt="Lucky" src="https://github.com/user-attachments/assets/4ed75cff-fe9f-418d-93a3-39f09f3dbe00" />
+[![love-on-top](media/photo.jpg)](media/photo.jpg?raw=true)
+[![if-aint-got-you](media/photo.jpg)](media/photo.jpg?raw=true)
+[![i-choose](media/photo.jpg)](media/photo.jpg?raw=true)
+[![here-with-me](media/photo.jpg)](media/photo.jpg?raw=true)
+[![best-part](media/photo.jpg)](media/photo.jpg?raw=true)
+[![ruin the friendship](media/photo.jpg)](media/photo.jpg?raw=true)
+[![risk-it-all](media/photo.jpg)](media/photo.jpg?raw=true)
+[![old-love](media/photo.jpg)](media/photo.jpg?raw=true)
+[![na-para-bang](media/photo.jpg)](media/photo.jpg?raw=true)
+[![Lucky](media/photo.jpg)](media/photo.jpg?raw=true)
 
